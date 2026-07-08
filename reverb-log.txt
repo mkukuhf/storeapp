@@ -1,0 +1,703 @@
+Running 2.9.1 (2025-11-13 16:10:38) with PHP 8.4.12 on Windows NT / 10.0
+Reading ./composer.json (D:\Herd\storeapp\composer.json)
+Loading config file ./composer.json (D:\Herd\storeapp\composer.json)
+Checked CA file C:\Users\Kukuh\.config\herd\config\php\cacert.pem: valid
+Executing command (D:\Herd\storeapp): git branch -a --no-color --no-abbrev -v
+Executing command (D:\Herd\storeapp): git describe --exact-match --tags
+Executing command (D:\Herd\storeapp): git log --pretty=%H -n1 HEAD --no-show-signature
+Executing command (D:\Herd\storeapp): hg branch
+Executing command (D:\Herd\storeapp): fossil branch list
+Executing command (D:\Herd\storeapp): fossil tag list
+Executing command (D:\Herd\storeapp): svn info --xml
+Failed to initialize global composer: Composer could not find the config file: C:/Users/Kukuh/AppData/Roaming/Composer/composer.json
+
+Reading D:\Herd\storeapp/vendor/composer/installed.json (D:\Herd\storeapp\vendor\composer\installed.json)
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/packages.json from cache
+Downloading https://repo.packagist.org/packages.json if modified
+[304] https://repo.packagist.org/packages.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~reverb.json from cache
+Downloading https://repo.packagist.org/p2/laravel/reverb.json if modified
+[304] https://repo.packagist.org/p2/laravel/reverb.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~reverb.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~reverb~dev.json from cache
+Downloading https://repo.packagist.org/p2/laravel/reverb~dev.json if modified
+[304] https://repo.packagist.org/p2/laravel/reverb~dev.json
+[32m./composer.json has been updated[39m
+Reading ./composer.json (D:\Herd\storeapp\composer.json)
+Loading config file ./composer.json (D:\Herd\storeapp\composer.json)
+Executing command (D:\Herd\storeapp): git branch -a --no-color --no-abbrev -v
+Executing command (D:\Herd\storeapp): git describe --exact-match --tags
+Executing command (D:\Herd\storeapp): git log --pretty=%H -n1 HEAD --no-show-signature
+Executing command (D:\Herd\storeapp): hg branch
+Executing command (D:\Herd\storeapp): fossil branch list
+Executing command (D:\Herd\storeapp): fossil tag list
+Executing command (D:\Herd\storeapp): svn info --xml
+Failed to initialize global composer: Composer could not find the config file: C:/Users/Kukuh/AppData/Roaming/Composer/composer.json
+
+Reading D:\Herd\storeapp/vendor/composer/installed.json (D:\Herd\storeapp\vendor\composer\installed.json)
+[32mRunning composer update laravel/reverb[39m
+Reading ./composer.lock (D:\Herd\storeapp\composer.lock)
+[32mLoading composer repositories with package information[39m
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/packages.json from cache
+Downloading https://repo.packagist.org/packages.json if modified
+[304] https://repo.packagist.org/packages.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~reverb.json from cache
+Downloading https://repo.packagist.org/p2/laravel/reverb.json if modified
+[304] https://repo.packagist.org/p2/laravel/reverb.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-clue~redis-react.json from cache
+Downloading https://repo.packagist.org/p2/clue/redis-react.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-pusher~pusher-php-server.json from cache
+Downloading https://repo.packagist.org/p2/pusher/pusher-php-server.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ratchet~rfc6455.json from cache
+Downloading https://repo.packagist.org/p2/ratchet/rfc6455.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise-timer.json from cache
+Downloading https://repo.packagist.org/p2/react/promise-timer.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~socket.json from cache
+Downloading https://repo.packagist.org/p2/react/socket.json if modified
+[304] https://repo.packagist.org/p2/clue/redis-react.json
+[304] https://repo.packagist.org/p2/pusher/pusher-php-server.json
+[304] https://repo.packagist.org/p2/ratchet/rfc6455.json
+[304] https://repo.packagist.org/p2/react/promise-timer.json
+[304] https://repo.packagist.org/p2/react/socket.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-clue~redis-protocol.json from cache
+Downloading https://repo.packagist.org/p2/clue/redis-protocol.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-evenement~evenement.json from cache
+Downloading https://repo.packagist.org/p2/evenement/evenement.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~event-loop.json from cache
+Downloading https://repo.packagist.org/p2/react/event-loop.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise.json from cache
+Downloading https://repo.packagist.org/p2/react/promise.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise-timer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~socket.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-paragonie~sodium_compat.json from cache
+Downloading https://repo.packagist.org/p2/paragonie/sodium_compat.json if modified
+Downloading https://repo.packagist.org/p2/psr/http-factory-implementation.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~dns.json from cache
+Downloading https://repo.packagist.org/p2/react/dns.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~stream.json from cache
+Downloading https://repo.packagist.org/p2/react/stream.json if modified
+[304] https://repo.packagist.org/p2/clue/redis-protocol.json
+[304] https://repo.packagist.org/p2/react/event-loop.json
+[304] https://repo.packagist.org/p2/evenement/evenement.json
+[304] https://repo.packagist.org/p2/react/promise.json
+[304] https://repo.packagist.org/p2/paragonie/sodium_compat.json
+[404] https://repo.packagist.org/p2/psr/http-factory-implementation.json
+[304] https://repo.packagist.org/p2/react/dns.json
+[304] https://repo.packagist.org/p2/react/stream.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~dns.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise-timer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-paragonie~random_compat.json from cache
+Downloading https://repo.packagist.org/p2/paragonie/random_compat.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~cache.json from cache
+Downloading https://repo.packagist.org/p2/react/cache.json if modified
+[304] https://repo.packagist.org/p2/paragonie/random_compat.json
+[304] https://repo.packagist.org/p2/react/cache.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise-timer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~event-loop.json from cache
+Built pool.
+Running security advisory pool filter.
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-anourvalar~eloquent-serialize.json from cache
+Downloading https://repo.packagist.org/p2/anourvalar/eloquent-serialize.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-blade-ui-kit~blade-heroicons.json from cache
+Downloading https://repo.packagist.org/p2/blade-ui-kit/blade-heroicons.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-blade-ui-kit~blade-icons.json from cache
+Downloading https://repo.packagist.org/p2/blade-ui-kit/blade-icons.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-brick~math.json from cache
+Downloading https://repo.packagist.org/p2/brick/math.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-carbonphp~carbon-doctrine-types.json from cache
+Downloading https://repo.packagist.org/p2/carbonphp/carbon-doctrine-types.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-composer~semver.json from cache
+Downloading https://repo.packagist.org/p2/composer/semver.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-danharrin~date-format-converter.json from cache
+Downloading https://repo.packagist.org/p2/danharrin/date-format-converter.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-danharrin~livewire-rate-limiting.json from cache
+Downloading https://repo.packagist.org/p2/danharrin/livewire-rate-limiting.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-dflydev~dot-access-data.json from cache
+Downloading https://repo.packagist.org/p2/dflydev/dot-access-data.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-doctrine~dbal.json from cache
+Downloading https://repo.packagist.org/p2/doctrine/dbal.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-doctrine~deprecations.json from cache
+Downloading https://repo.packagist.org/p2/doctrine/deprecations.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-doctrine~inflector.json from cache
+Downloading https://repo.packagist.org/p2/doctrine/inflector.json if modified
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-doctrine~lexer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-dragonmantank~cron-expression.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-egulias~email-validator.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-facade~ignition-contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~actions.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~filament.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~forms.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~infolists.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~notifications.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~spatie-laravel-media-library-plugin.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~spatie-laravel-tags-plugin.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~support.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~tables.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~widgets.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-fruitcake~php-cors.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-graham-campbell~manager.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-graham-campbell~result-type.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~guzzle.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~promises.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~psr7.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~uri-template.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-hashids~hashids.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-kirschbaum-development~eloquent-power-joins.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~framework.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~prompts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~serializable-closure.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~tinker.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~commonmark.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~config.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~csv.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~flysystem.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~flysystem-local.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~mime-type-detection.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~uri.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-league~uri-interfaces.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-livewire~livewire.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-lorisleiva~laravel-actions.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-lorisleiva~lody.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-maennchen~zipstream-php.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-masterminds~html5.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-monolog~monolog.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nesbot~carbon.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nette~schema.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nette~utils.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nikic~php-parser.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nunomaduro~termwind.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-openspout~openspout.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpdocumentor~reflection-common.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpdocumentor~reflection-docblock.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpdocumentor~type-resolver.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpoption~phpoption.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpstan~phpdoc-parser.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~cache.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~clock.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~container.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~event-dispatcher.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~http-client.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~http-factory.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~http-message.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~log.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psr~simple-cache.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-psy~psysh.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ralouphie~getallheaders.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ramsey~collection.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ramsey~uuid.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ryangjchandler~blade-capture-directive.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~color.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~eloquent-sortable.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~image.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~image-optimizer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~invade.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-activitylog.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-data.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-medialibrary.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-model-states.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-package-tools.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-tags.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-translatable.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~laravel-webhook-client.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~php-attribute-reader.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~php-structure-discoverer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-spatie~temporary-directory.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~clock.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~console.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~css-selector.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~deprecation-contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~error-handler.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~event-dispatcher.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~event-dispatcher-contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~finder.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~html-sanitizer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~http-foundation.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~http-kernel.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~mailer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~mime.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-ctype.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-intl-grapheme.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-intl-idn.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-intl-normalizer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-mbstring.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-php80.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-php83.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-php84.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-php85.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~polyfill-uuid.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~process.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~routing.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~service-contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~string.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~translation.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~translation-contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~uid.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~var-dumper.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-tijsverkoyen~css-to-inline-styles.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-vinkla~hashids.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-vlucas~phpdotenv.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-voku~portable-ascii.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-webmozart~assert.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-fakerphp~faker.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filp~whoops.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-hamcrest~hamcrest-php.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~pail.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~pint.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~sail.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-mockery~mockery.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-myclabs~deep-copy.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-nunomaduro~collision.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phar-io~manifest.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phar-io~version.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~php-code-coverage.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~php-file-iterator.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~php-invoker.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~php-text-template.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~php-timer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-phpunit~phpunit.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~cli-parser.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~code-unit.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~code-unit-reverse-lookup.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~comparator.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~complexity.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~diff.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~environment.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~exporter.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~global-state.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~lines-of-code.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~object-enumerator.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~object-reflector.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~recursion-context.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~type.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-sebastian~version.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-staabm~side-effects-detector.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-symfony~yaml.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-theseer~tokenizer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~reverb.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-clue~redis-react.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-pusher~pusher-php-server.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-ratchet~rfc6455.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise-timer.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~socket.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-clue~redis-protocol.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~event-loop.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-evenement~evenement.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~promise.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-paragonie~sodium_compat.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~dns.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~stream.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-paragonie~random_compat.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-react~cache.json from cache
+[304] https://repo.packagist.org/p2/anourvalar/eloquent-serialize.json
+[304] https://repo.packagist.org/p2/blade-ui-kit/blade-heroicons.json
+[304] https://repo.packagist.org/p2/blade-ui-kit/blade-icons.json
+[304] https://repo.packagist.org/p2/brick/math.json
+Downloading https://repo.packagist.org/p2/doctrine/lexer.json if modified
+Downloading https://repo.packagist.org/p2/dragonmantank/cron-expression.json if modified
+Downloading https://repo.packagist.org/p2/egulias/email-validator.json if modified
+Downloading https://repo.packagist.org/p2/facade/ignition-contracts.json if modified
+[304] https://repo.packagist.org/p2/carbonphp/carbon-doctrine-types.json
+[304] https://repo.packagist.org/p2/composer/semver.json
+[304] https://repo.packagist.org/p2/danharrin/date-format-converter.json
+[304] https://repo.packagist.org/p2/danharrin/livewire-rate-limiting.json
+[304] https://repo.packagist.org/p2/dflydev/dot-access-data.json
+[304] https://repo.packagist.org/p2/doctrine/dbal.json
+[304] https://repo.packagist.org/p2/doctrine/deprecations.json
+[304] https://repo.packagist.org/p2/doctrine/inflector.json
+Downloading https://repo.packagist.org/p2/filament/actions.json if modified
+Downloading https://repo.packagist.org/p2/filament/filament.json if modified
+Downloading https://repo.packagist.org/p2/filament/forms.json if modified
+Downloading https://repo.packagist.org/p2/filament/infolists.json if modified
+Downloading https://repo.packagist.org/p2/filament/notifications.json if modified
+Downloading https://repo.packagist.org/p2/filament/spatie-laravel-media-library-plugin.json if modified
+Downloading https://repo.packagist.org/p2/filament/spatie-laravel-tags-plugin.json if modified
+Downloading https://repo.packagist.org/p2/filament/support.json if modified
+[304] https://repo.packagist.org/p2/doctrine/lexer.json
+[304] https://repo.packagist.org/p2/dragonmantank/cron-expression.json
+[304] https://repo.packagist.org/p2/egulias/email-validator.json
+[304] https://repo.packagist.org/p2/facade/ignition-contracts.json
+Downloading https://repo.packagist.org/p2/filament/tables.json if modified
+Downloading https://repo.packagist.org/p2/filament/widgets.json if modified
+Downloading https://repo.packagist.org/p2/fruitcake/php-cors.json if modified
+Downloading https://repo.packagist.org/p2/graham-campbell/manager.json if modified
+[304] https://repo.packagist.org/p2/filament/actions.json
+[304] https://repo.packagist.org/p2/filament/filament.json
+[304] https://repo.packagist.org/p2/filament/forms.json
+[304] https://repo.packagist.org/p2/filament/infolists.json
+[304] https://repo.packagist.org/p2/filament/notifications.json
+[304] https://repo.packagist.org/p2/filament/spatie-laravel-media-library-plugin.json
+[304] https://repo.packagist.org/p2/filament/spatie-laravel-tags-plugin.json
+[304] https://repo.packagist.org/p2/filament/support.json
+Downloading https://repo.packagist.org/p2/graham-campbell/result-type.json if modified
+Downloading https://repo.packagist.org/p2/guzzlehttp/guzzle.json if modified
+Downloading https://repo.packagist.org/p2/guzzlehttp/promises.json if modified
+Downloading https://repo.packagist.org/p2/guzzlehttp/psr7.json if modified
+Downloading https://repo.packagist.org/p2/guzzlehttp/uri-template.json if modified
+Downloading https://repo.packagist.org/p2/hashids/hashids.json if modified
+Downloading https://repo.packagist.org/p2/kirschbaum-development/eloquent-power-joins.json if modified
+Downloading https://repo.packagist.org/p2/laravel/framework.json if modified
+[304] https://repo.packagist.org/p2/filament/tables.json
+[304] https://repo.packagist.org/p2/filament/widgets.json
+[304] https://repo.packagist.org/p2/fruitcake/php-cors.json
+[304] https://repo.packagist.org/p2/graham-campbell/manager.json
+Downloading https://repo.packagist.org/p2/laravel/prompts.json if modified
+Downloading https://repo.packagist.org/p2/laravel/serializable-closure.json if modified
+Downloading https://repo.packagist.org/p2/laravel/tinker.json if modified
+Downloading https://repo.packagist.org/p2/league/commonmark.json if modified
+[304] https://repo.packagist.org/p2/graham-campbell/result-type.json
+[304] https://repo.packagist.org/p2/guzzlehttp/guzzle.json
+[304] https://repo.packagist.org/p2/guzzlehttp/promises.json
+[304] https://repo.packagist.org/p2/guzzlehttp/psr7.json
+[304] https://repo.packagist.org/p2/guzzlehttp/uri-template.json
+[304] https://repo.packagist.org/p2/hashids/hashids.json
+[304] https://repo.packagist.org/p2/kirschbaum-development/eloquent-power-joins.json
+[304] https://repo.packagist.org/p2/laravel/framework.json
+Downloading https://repo.packagist.org/p2/league/config.json if modified
+Downloading https://repo.packagist.org/p2/league/csv.json if modified
+Downloading https://repo.packagist.org/p2/league/flysystem.json if modified
+Downloading https://repo.packagist.org/p2/league/flysystem-local.json if modified
+Downloading https://repo.packagist.org/p2/league/mime-type-detection.json if modified
+Downloading https://repo.packagist.org/p2/league/uri.json if modified
+Downloading https://repo.packagist.org/p2/league/uri-interfaces.json if modified
+Downloading https://repo.packagist.org/p2/livewire/livewire.json if modified
+[304] https://repo.packagist.org/p2/laravel/prompts.json
+[304] https://repo.packagist.org/p2/laravel/serializable-closure.json
+[304] https://repo.packagist.org/p2/laravel/tinker.json
+[304] https://repo.packagist.org/p2/league/commonmark.json
+Downloading https://repo.packagist.org/p2/lorisleiva/laravel-actions.json if modified
+Downloading https://repo.packagist.org/p2/lorisleiva/lody.json if modified
+Downloading https://repo.packagist.org/p2/maennchen/zipstream-php.json if modified
+Downloading https://repo.packagist.org/p2/masterminds/html5.json if modified
+[304] https://repo.packagist.org/p2/league/config.json
+[304] https://repo.packagist.org/p2/league/csv.json
+[304] https://repo.packagist.org/p2/league/flysystem.json
+[304] https://repo.packagist.org/p2/league/flysystem-local.json
+[304] https://repo.packagist.org/p2/league/mime-type-detection.json
+[304] https://repo.packagist.org/p2/league/uri.json
+[304] https://repo.packagist.org/p2/league/uri-interfaces.json
+[304] https://repo.packagist.org/p2/livewire/livewire.json
+Downloading https://repo.packagist.org/p2/monolog/monolog.json if modified
+Downloading https://repo.packagist.org/p2/nesbot/carbon.json if modified
+Downloading https://repo.packagist.org/p2/nette/schema.json if modified
+Downloading https://repo.packagist.org/p2/nette/utils.json if modified
+Downloading https://repo.packagist.org/p2/nikic/php-parser.json if modified
+Downloading https://repo.packagist.org/p2/nunomaduro/termwind.json if modified
+Downloading https://repo.packagist.org/p2/openspout/openspout.json if modified
+Downloading https://repo.packagist.org/p2/phpdocumentor/reflection-common.json if modified
+[304] https://repo.packagist.org/p2/lorisleiva/laravel-actions.json
+[304] https://repo.packagist.org/p2/lorisleiva/lody.json
+[304] https://repo.packagist.org/p2/maennchen/zipstream-php.json
+[304] https://repo.packagist.org/p2/masterminds/html5.json
+Downloading https://repo.packagist.org/p2/phpdocumentor/reflection-docblock.json if modified
+Downloading https://repo.packagist.org/p2/phpdocumentor/type-resolver.json if modified
+Downloading https://repo.packagist.org/p2/phpoption/phpoption.json if modified
+Downloading https://repo.packagist.org/p2/phpstan/phpdoc-parser.json if modified
+[304] https://repo.packagist.org/p2/monolog/monolog.json
+[304] https://repo.packagist.org/p2/nesbot/carbon.json
+[304] https://repo.packagist.org/p2/nette/schema.json
+[304] https://repo.packagist.org/p2/nette/utils.json
+[304] https://repo.packagist.org/p2/nikic/php-parser.json
+[304] https://repo.packagist.org/p2/nunomaduro/termwind.json
+[304] https://repo.packagist.org/p2/openspout/openspout.json
+[304] https://repo.packagist.org/p2/phpdocumentor/reflection-common.json
+Downloading https://repo.packagist.org/p2/psr/cache.json if modified
+Downloading https://repo.packagist.org/p2/psr/clock.json if modified
+Downloading https://repo.packagist.org/p2/psr/container.json if modified
+Downloading https://repo.packagist.org/p2/psr/event-dispatcher.json if modified
+Downloading https://repo.packagist.org/p2/psr/http-client.json if modified
+Downloading https://repo.packagist.org/p2/psr/http-factory.json if modified
+Downloading https://repo.packagist.org/p2/psr/http-message.json if modified
+Downloading https://repo.packagist.org/p2/psr/log.json if modified
+[304] https://repo.packagist.org/p2/phpdocumentor/reflection-docblock.json
+[304] https://repo.packagist.org/p2/phpdocumentor/type-resolver.json
+[304] https://repo.packagist.org/p2/phpoption/phpoption.json
+[304] https://repo.packagist.org/p2/phpstan/phpdoc-parser.json
+Downloading https://repo.packagist.org/p2/psr/simple-cache.json if modified
+Downloading https://repo.packagist.org/p2/psy/psysh.json if modified
+Downloading https://repo.packagist.org/p2/ralouphie/getallheaders.json if modified
+Downloading https://repo.packagist.org/p2/ramsey/collection.json if modified
+[304] https://repo.packagist.org/p2/psr/cache.json
+[304] https://repo.packagist.org/p2/psr/clock.json
+[304] https://repo.packagist.org/p2/psr/container.json
+[304] https://repo.packagist.org/p2/psr/event-dispatcher.json
+[304] https://repo.packagist.org/p2/psr/http-client.json
+[304] https://repo.packagist.org/p2/psr/http-factory.json
+[304] https://repo.packagist.org/p2/psr/http-message.json
+[304] https://repo.packagist.org/p2/psr/log.json
+Downloading https://repo.packagist.org/p2/ramsey/uuid.json if modified
+Downloading https://repo.packagist.org/p2/ryangjchandler/blade-capture-directive.json if modified
+Downloading https://repo.packagist.org/p2/spatie/color.json if modified
+Downloading https://repo.packagist.org/p2/spatie/eloquent-sortable.json if modified
+Downloading https://repo.packagist.org/p2/spatie/image.json if modified
+Downloading https://repo.packagist.org/p2/spatie/image-optimizer.json if modified
+Downloading https://repo.packagist.org/p2/spatie/invade.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-activitylog.json if modified
+[304] https://repo.packagist.org/p2/psr/simple-cache.json
+[304] https://repo.packagist.org/p2/psy/psysh.json
+[304] https://repo.packagist.org/p2/ralouphie/getallheaders.json
+[304] https://repo.packagist.org/p2/ramsey/collection.json
+Downloading https://repo.packagist.org/p2/spatie/laravel-data.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-medialibrary.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-model-states.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-package-tools.json if modified
+[304] https://repo.packagist.org/p2/ramsey/uuid.json
+[304] https://repo.packagist.org/p2/ryangjchandler/blade-capture-directive.json
+[304] https://repo.packagist.org/p2/spatie/color.json
+[304] https://repo.packagist.org/p2/spatie/eloquent-sortable.json
+[304] https://repo.packagist.org/p2/spatie/image.json
+[304] https://repo.packagist.org/p2/spatie/image-optimizer.json
+[304] https://repo.packagist.org/p2/spatie/invade.json
+[304] https://repo.packagist.org/p2/spatie/laravel-activitylog.json
+Downloading https://repo.packagist.org/p2/spatie/laravel-tags.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-translatable.json if modified
+Downloading https://repo.packagist.org/p2/spatie/laravel-webhook-client.json if modified
+Downloading https://repo.packagist.org/p2/spatie/php-attribute-reader.json if modified
+Downloading https://repo.packagist.org/p2/spatie/php-structure-discoverer.json if modified
+Downloading https://repo.packagist.org/p2/spatie/temporary-directory.json if modified
+Downloading https://repo.packagist.org/p2/symfony/clock.json if modified
+Downloading https://repo.packagist.org/p2/symfony/console.json if modified
+[304] https://repo.packagist.org/p2/spatie/laravel-data.json
+[304] https://repo.packagist.org/p2/spatie/laravel-medialibrary.json
+[304] https://repo.packagist.org/p2/spatie/laravel-model-states.json
+[304] https://repo.packagist.org/p2/spatie/laravel-package-tools.json
+Downloading https://repo.packagist.org/p2/symfony/css-selector.json if modified
+Downloading https://repo.packagist.org/p2/symfony/deprecation-contracts.json if modified
+Downloading https://repo.packagist.org/p2/symfony/error-handler.json if modified
+Downloading https://repo.packagist.org/p2/symfony/event-dispatcher.json if modified
+[304] https://repo.packagist.org/p2/spatie/laravel-tags.json
+[304] https://repo.packagist.org/p2/spatie/laravel-translatable.json
+[304] https://repo.packagist.org/p2/spatie/laravel-webhook-client.json
+[304] https://repo.packagist.org/p2/spatie/php-attribute-reader.json
+[304] https://repo.packagist.org/p2/spatie/php-structure-discoverer.json
+[304] https://repo.packagist.org/p2/spatie/temporary-directory.json
+[304] https://repo.packagist.org/p2/symfony/clock.json
+[304] https://repo.packagist.org/p2/symfony/console.json
+Downloading https://repo.packagist.org/p2/symfony/event-dispatcher-contracts.json if modified
+Downloading https://repo.packagist.org/p2/symfony/finder.json if modified
+Downloading https://repo.packagist.org/p2/symfony/html-sanitizer.json if modified
+Downloading https://repo.packagist.org/p2/symfony/http-foundation.json if modified
+Downloading https://repo.packagist.org/p2/symfony/http-kernel.json if modified
+Downloading https://repo.packagist.org/p2/symfony/mailer.json if modified
+Downloading https://repo.packagist.org/p2/symfony/mime.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-ctype.json if modified
+[304] https://repo.packagist.org/p2/symfony/css-selector.json
+[304] https://repo.packagist.org/p2/symfony/deprecation-contracts.json
+[304] https://repo.packagist.org/p2/symfony/error-handler.json
+[304] https://repo.packagist.org/p2/symfony/event-dispatcher.json
+Downloading https://repo.packagist.org/p2/symfony/polyfill-intl-grapheme.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-intl-idn.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-intl-normalizer.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-mbstring.json if modified
+[304] https://repo.packagist.org/p2/symfony/event-dispatcher-contracts.json
+[304] https://repo.packagist.org/p2/symfony/finder.json
+[304] https://repo.packagist.org/p2/symfony/html-sanitizer.json
+[304] https://repo.packagist.org/p2/symfony/http-foundation.json
+[304] https://repo.packagist.org/p2/symfony/http-kernel.json
+[304] https://repo.packagist.org/p2/symfony/mailer.json
+[304] https://repo.packagist.org/p2/symfony/mime.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-ctype.json
+Downloading https://repo.packagist.org/p2/symfony/polyfill-php80.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-php83.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-php84.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-php85.json if modified
+Downloading https://repo.packagist.org/p2/symfony/polyfill-uuid.json if modified
+Downloading https://repo.packagist.org/p2/symfony/process.json if modified
+Downloading https://repo.packagist.org/p2/symfony/routing.json if modified
+Downloading https://repo.packagist.org/p2/symfony/service-contracts.json if modified
+[304] https://repo.packagist.org/p2/symfony/polyfill-intl-grapheme.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-intl-idn.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-intl-normalizer.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-mbstring.json
+Downloading https://repo.packagist.org/p2/symfony/string.json if modified
+Downloading https://repo.packagist.org/p2/symfony/translation.json if modified
+Downloading https://repo.packagist.org/p2/symfony/translation-contracts.json if modified
+Downloading https://repo.packagist.org/p2/symfony/uid.json if modified
+[304] https://repo.packagist.org/p2/symfony/polyfill-php80.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-php83.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-php84.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-php85.json
+[304] https://repo.packagist.org/p2/symfony/polyfill-uuid.json
+[304] https://repo.packagist.org/p2/symfony/process.json
+[304] https://repo.packagist.org/p2/symfony/routing.json
+[304] https://repo.packagist.org/p2/symfony/service-contracts.json
+Downloading https://repo.packagist.org/p2/symfony/var-dumper.json if modified
+Downloading https://repo.packagist.org/p2/tijsverkoyen/css-to-inline-styles.json if modified
+Downloading https://repo.packagist.org/p2/vinkla/hashids.json if modified
+Downloading https://repo.packagist.org/p2/vlucas/phpdotenv.json if modified
+Downloading https://repo.packagist.org/p2/voku/portable-ascii.json if modified
+Downloading https://repo.packagist.org/p2/webmozart/assert.json if modified
+Downloading https://repo.packagist.org/p2/fakerphp/faker.json if modified
+Downloading https://repo.packagist.org/p2/filp/whoops.json if modified
+[304] https://repo.packagist.org/p2/symfony/string.json
+[304] https://repo.packagist.org/p2/symfony/translation.json
+[304] https://repo.packagist.org/p2/symfony/translation-contracts.json
+[304] https://repo.packagist.org/p2/symfony/uid.json
+Downloading https://repo.packagist.org/p2/hamcrest/hamcrest-php.json if modified
+Downloading https://repo.packagist.org/p2/laravel/pail.json if modified
+Downloading https://repo.packagist.org/p2/laravel/pint.json if modified
+Downloading https://repo.packagist.org/p2/laravel/sail.json if modified
+[304] https://repo.packagist.org/p2/symfony/var-dumper.json
+[304] https://repo.packagist.org/p2/tijsverkoyen/css-to-inline-styles.json
+[304] https://repo.packagist.org/p2/vinkla/hashids.json
+[304] https://repo.packagist.org/p2/vlucas/phpdotenv.json
+[304] https://repo.packagist.org/p2/voku/portable-ascii.json
+[304] https://repo.packagist.org/p2/webmozart/assert.json
+[304] https://repo.packagist.org/p2/fakerphp/faker.json
+[304] https://repo.packagist.org/p2/filp/whoops.json
+Downloading https://repo.packagist.org/p2/mockery/mockery.json if modified
+Downloading https://repo.packagist.org/p2/myclabs/deep-copy.json if modified
+Downloading https://repo.packagist.org/p2/nunomaduro/collision.json if modified
+Downloading https://repo.packagist.org/p2/phar-io/manifest.json if modified
+Downloading https://repo.packagist.org/p2/phar-io/version.json if modified
+Downloading https://repo.packagist.org/p2/phpunit/php-code-coverage.json if modified
+Downloading https://repo.packagist.org/p2/phpunit/php-file-iterator.json if modified
+Downloading https://repo.packagist.org/p2/phpunit/php-invoker.json if modified
+[304] https://repo.packagist.org/p2/hamcrest/hamcrest-php.json
+[304] https://repo.packagist.org/p2/laravel/pail.json
+[304] https://repo.packagist.org/p2/laravel/pint.json
+[304] https://repo.packagist.org/p2/laravel/sail.json
+Downloading https://repo.packagist.org/p2/phpunit/php-text-template.json if modified
+Downloading https://repo.packagist.org/p2/phpunit/php-timer.json if modified
+Downloading https://repo.packagist.org/p2/phpunit/phpunit.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/cli-parser.json if modified
+[304] https://repo.packagist.org/p2/mockery/mockery.json
+[304] https://repo.packagist.org/p2/myclabs/deep-copy.json
+[304] https://repo.packagist.org/p2/nunomaduro/collision.json
+[304] https://repo.packagist.org/p2/phar-io/manifest.json
+[304] https://repo.packagist.org/p2/phar-io/version.json
+[304] https://repo.packagist.org/p2/phpunit/php-code-coverage.json
+[304] https://repo.packagist.org/p2/phpunit/php-file-iterator.json
+[304] https://repo.packagist.org/p2/phpunit/php-invoker.json
+Downloading https://repo.packagist.org/p2/sebastian/code-unit.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/code-unit-reverse-lookup.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/comparator.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/complexity.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/diff.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/environment.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/exporter.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/global-state.json if modified
+[304] https://repo.packagist.org/p2/phpunit/php-text-template.json
+[304] https://repo.packagist.org/p2/phpunit/php-timer.json
+[304] https://repo.packagist.org/p2/phpunit/phpunit.json
+[304] https://repo.packagist.org/p2/sebastian/cli-parser.json
+Downloading https://repo.packagist.org/p2/sebastian/lines-of-code.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/object-enumerator.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/object-reflector.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/recursion-context.json if modified
+[304] https://repo.packagist.org/p2/sebastian/code-unit.json
+[304] https://repo.packagist.org/p2/sebastian/code-unit-reverse-lookup.json
+[304] https://repo.packagist.org/p2/sebastian/comparator.json
+[304] https://repo.packagist.org/p2/sebastian/complexity.json
+[304] https://repo.packagist.org/p2/sebastian/diff.json
+[304] https://repo.packagist.org/p2/sebastian/environment.json
+[304] https://repo.packagist.org/p2/sebastian/exporter.json
+[304] https://repo.packagist.org/p2/sebastian/global-state.json
+Downloading https://repo.packagist.org/p2/sebastian/type.json if modified
+Downloading https://repo.packagist.org/p2/sebastian/version.json if modified
+Downloading https://repo.packagist.org/p2/staabm/side-effects-detector.json if modified
+Downloading https://repo.packagist.org/p2/symfony/yaml.json if modified
+Downloading https://repo.packagist.org/p2/theseer/tokenizer.json if modified
+[304] https://repo.packagist.org/p2/sebastian/lines-of-code.json
+[304] https://repo.packagist.org/p2/sebastian/object-enumerator.json
+[304] https://repo.packagist.org/p2/sebastian/object-reflector.json
+[304] https://repo.packagist.org/p2/sebastian/recursion-context.json
+[304] https://repo.packagist.org/p2/sebastian/type.json
+[304] https://repo.packagist.org/p2/sebastian/version.json
+[304] https://repo.packagist.org/p2/staabm/side-effects-detector.json
+[304] https://repo.packagist.org/p2/symfony/yaml.json
+[304] https://repo.packagist.org/p2/theseer/tokenizer.json
+Security advisory pool filter completed in 2.430 seconds
+[32mFound 494 package versions referenced in your dependency graph. 106 (21%) were filtered away.[39m
+Running pool optimizer.
+Pool optimizer completed in 0.231 seconds
+[32mFound 388 package versions referenced in your dependency graph. 93 (24%) were optimized away.[39m
+[32mUpdating dependencies[39m
+Generating rules
+Resolving dependencies through SAT
+
+Dependency resolution completed in 0.004 seconds
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-filament~filament.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~framework.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~support.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/support.json if modified
+[304] https://repo.packagist.org/p2/illuminate/support.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~database.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/database.json if modified
+[304] https://repo.packagist.org/p2/illuminate/database.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~console.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/console.json if modified
+[304] https://repo.packagist.org/p2/illuminate/console.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~database.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~contracts.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/contracts.json if modified
+[304] https://repo.packagist.org/p2/illuminate/contracts.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~config.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/config.json if modified
+[304] https://repo.packagist.org/p2/illuminate/config.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~bus.json from cache
+Downloading https://repo.packagist.org/p2/illuminate/bus.json if modified
+[304] https://repo.packagist.org/p2/illuminate/bus.json
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-laravel~framework.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~bus.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~contracts.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~console.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-illuminate~console.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~psr7.json from cache
+Reading C:/Users/Kukuh/AppData/Local/Composer/repo/https---repo.packagist.org/provider-guzzlehttp~psr7.json from cache
+[37;41mYour requirements could not be resolved to an installable set of packages.[39;49m
+
+  Problem 1
+    - Root composer.json requires filament/filament 3.3 (exact version match: 3.3, 3.3.0 or 3.3.0.0), found filament/filament[v3.3.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-317j-243v-z7tc") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 2
+    - Root composer.json requires laravel/framework ^12.0, found laravel/framework[v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 3
+    - filament/spatie-laravel-media-library-plugin is locked to version v3.3.0 and an update of this package was not requested.
+    - filament/spatie-laravel-media-library-plugin v3.3.0 requires illuminate/support ^10.45|^11.0|^12.0 -> found illuminate/support[v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 4
+    - filament/spatie-laravel-tags-plugin is locked to version v3.3.0 and an update of this package was not requested.
+    - filament/spatie-laravel-tags-plugin v3.3.0 requires illuminate/database ^10.45|^11.0|^12.0 -> found illuminate/database[v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 5
+    - laravel/tinker is locked to version v2.11.1 and an update of this package was not requested.
+    - laravel/tinker v2.11.1 requires illuminate/console ^6.0|^7.0|^8.0|^9.0|^10.0|^11.0|^12.0 -> found illuminate/console[v6.0.0, v6.0.1, v6.0.2, v6.0.3, v6.0.4, v6.1.0, v6.2.0, v6.3.0, v6.4.1, v6.5.0, v6.5.1, v6.5.2, v6.6.0, v6.6.1, v6.6.2, v6.7.0, v6.8.0, v6.10.0, v6.11.0, v6.12.0, v6.13.0, v6.13.1, v6.14.0, v6.15.0, v6.15.1, v6.16.0, v6.17.0, v6.17.1, v6.18.0, v6.18.1, v6.18.2, v6.18.3, v6.18.4, v6.18.5, v6.18.6, v6.18.7, v6.18.8, v6.18.9, v6.18.10, v6.18.11, v6.18.12, v6.18.13, v6.18.14, v6.18.15, v6.18.16, v6.18.17, v6.18.18, v6.18.19, v6.18.20, v6.18.21, v6.18.22, v6.18.23, v6.18.24, v6.18.25, v6.18.26, v6.18.27, v6.18.28, v6.18.29, v6.18.30, v6.18.31, v6.18.32, v6.18.33, v6.18.34, v6.18.35, v6.18.36, v6.18.37, v6.18.38, v6.18.39, v6.18.40, v6.18.41, v6.18.42, v6.18.43, v6.19.0, v6.19.1, v6.20.0, v6.20.1, v6.20.2, v6.20.3, v6.20.4, v6.20.5, v6.20.6, v6.20.7, v6.20.8, v6.20.9, v6.20.10, v6.20.11, v6.20.12, v6.20.13, v6.20.14, v6.20.15, v6.20.16, v6.20.17, v6.20.18, v6.20.19, v6.20.20, v6.20.21, v6.20.22, v6.20.23, v6.20.24, v6.20.25, v6.20.26, v6.20.27, v6.20.28, v6.20.29, v6.20.30, v6.20.31, v6.20.32, v6.20.33, v6.20.34, v6.20.35, v6.20.36, v6.20.37, v6.20.38, v6.20.39, v6.20.40, v6.20.41, v6.20.42, v6.20.43, v6.20.44, v7.0.0, v7.0.1, v7.0.2, v7.0.3, v7.0.4, v7.0.5, v7.0.6, v7.0.7, v7.0.8, v7.1.0, v7.1.1, v7.1.2, v7.1.3, v7.2.0, v7.2.1, v7.2.2, v7.3.0, v7.4.0, v7.5.0, v7.5.1, v7.5.2, v7.6.0, v7.6.1, v7.6.2, v7.7.0, v7.7.1, v7.8.0, v7.8.1, v7.9.0, v7.9.1, v7.9.2, v7.10.0, v7.10.1, v7.10.2, v7.10.3, v7.11.0, v7.12.0, v7.13.0, v7.14.0, v7.14.1, v7.15.0, v7.16.0, v7.16.1, v7.17.0, v7.17.1, v7.17.2, v7.18.0, v7.19.0, v7.19.1, v7.20.0, v7.21.0, v7.22.0, v7.22.1, v7.22.2, v7.22.3, v7.22.4, v7.23.0, v7.23.1, v7.23.2, v7.24.0, v7.25.0, v7.26.0, v7.26.1, v7.27.0, v7.28.0, v7.28.1, v7.28.2, v7.28.3, v7.28.4, v7.29.0, v7.29.1, v7.29.2, v7.29.3, v7.30.0, v7.30.1, v7.30.2, v7.30.3, v7.30.4, v7.30.5, v7.30.6, v8.0.0, v8.0.1, v8.0.2, v8.0.3, v8.0.4, v8.1.0, v8.2.0, v8.3.0, v8.4.0, v8.5.0, v8.6.0, v8.7.0, v8.7.1, v8.8.0, v8.9.0, v8.10.0, v8.11.0, v8.11.1, v8.11.2, v8.12.0, v8.12.1, v8.12.2, v8.12.3, v8.13.0, v8.14.0, v8.15.0, v8.16.0, v8.16.1, v8.17.0, v8.17.2, v8.18.0, v8.18.1, v8.19.0, v8.20.0, v8.20.1, v8.21.0, v8.22.0, v8.22.1, v8.23.1, v8.24.0, v8.25.0, v8.26.0, v8.26.1, v8.27.0, v8.28.0, v8.28.1, v8.29.0, v8.30.0, v8.30.1, v8.31.0, v8.32.0, v8.32.1, v8.33.0, v8.33.1, v8.34.0, v8.35.0, v8.35.1, v8.36.0, v8.36.1, v8.36.2, v8.37.0, v8.38.0, v8.39.0, v8.40.0, v8.41.0, v8.42.0, v8.42.1, v8.43.0, v8.44.0, v8.45.0, v8.45.1, v8.46.0, v8.47.0, v8.48.0, v8.48.1, v8.48.2, v8.49.0, v8.49.1, v8.49.2, v8.50.0, v8.51.0, v8.52.0, v8.53.0, v8.53.1, v8.54.0, v8.55.0, v8.56.0, v8.57.0, v8.58.0, v8.59.0, v8.60.0, v8.61.0, v8.62.0, v8.63.0, v8.64.0, v8.65.0, v8.66.0, v8.67.0, v8.68.0, v8.68.1, v8.69.0, v8.70.0, v8.70.1, v8.70.2, v8.71.0, v8.72.0, v8.73.0, v8.73.1, v8.73.2, v8.74.0, v8.75.0, v8.76.0, v8.76.1, v8.76.2, v8.77.0, v8.77.1, v8.78.0, v8.78.1, v8.79.0, v8.80.0, v8.81.0, v8.82.0, v8.83.0, v8.83.1, v8.83.2, v8.83.3, v8.83.4, v8.83.5, v8.83.6, v8.83.7, v8.83.8, v8.83.9, v8.83.10, v8.83.11, v8.83.12, v8.83.13, v8.83.14, v8.83.15, v8.83.16, v8.83.17, v8.83.18, v8.83.19, v8.83.20, v8.83.21, v8.83.22, v8.83.23, v8.83.24, v8.83.25, v8.83.26, v8.83.27, v9.0.0, v9.0.1, v9.0.2, v9.1.0, v9.2.0, v9.3.0, v9.3.1, v9.4.0, v9.4.1, v9.5.0, v9.5.1, v9.6.0, v9.7.0, v9.8.0, v9.8.1, v9.9.0, v9.10.0, v9.10.1, v9.11.0, v9.12.0, v9.12.1, v9.12.2, v9.13.0, v9.14.0, v9.14.1, v9.15.0, v9.16.0, v9.17.0, v9.18.0, v9.19.0, v9.20.0, v9.21.0, v9.21.1, v9.21.2, v9.21.3, v9.21.4, v9.21.5, v9.21.6, v9.22.0, v9.22.1, v9.23.0, v9.24.0, v9.25.0, v9.25.1, v9.26.0, v9.26.1, v9.27.0, v9.28.0, v9.29.0, v9.30.0, v9.30.1, v9.31.0, v9.32.0, v9.33.0, v9.34.0, v9.35.0, v9.35.1, v9.36.0, v9.36.1, v9.36.2, v9.36.3, v9.36.4, v9.37.0, v9.38.0, v9.39.0, v9.40.0, v9.40.1, v9.41.0, v9.42.0, v9.42.1, v9.42.2, v9.43.0, v9.44.0, v9.45.0, v9.45.1, v9.46.0, v9.47.0, v9.48.0, v9.49.0, v9.50.0, v9.50.1, v9.50.2, v9.51.0, v9.52.0, v9.52.1, v9.52.2, v9.52.3, v9.52.4, v9.52.5, v9.52.6, v9.52.7, v9.52.8, v9.52.9, v9.52.10, v9.52.11, v9.52.12, v9.52.13, v9.52.14, v9.52.15, v9.52.16, v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 6
+    - livewire/livewire is locked to version v3.8.1 and an update of this package was not requested.
+    - livewire/livewire v3.8.1 requires illuminate/database ^10.0|^11.0|^12.0|^13.0 -> found illuminate/database[v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 7
+    - lorisleiva/laravel-actions is locked to version v2.10.1 and an update of this package was not requested.
+    - lorisleiva/laravel-actions v2.10.1 requires illuminate/contracts ^11.0|^12.0|^13.0 -> found illuminate/contracts[v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 8
+    - spatie/laravel-activitylog is locked to version 5.0.0 and an update of this package was not requested.
+    - spatie/laravel-activitylog 5.0.0 requires illuminate/config ^12.0 || ^13.0 -> found illuminate/config[v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 9
+    - spatie/laravel-data is locked to version 4.23.0 and an update of this package was not requested.
+    - spatie/laravel-data 4.23.0 requires illuminate/contracts ^10.0|^11.0|^12.0|^13.0 -> found illuminate/contracts[v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 10
+    - spatie/laravel-medialibrary is locked to version 11.23.0 and an update of this package was not requested.
+    - spatie/laravel-medialibrary 11.23.0 requires illuminate/bus ^10.2|^11.0|^12.0|^13.0 -> found illuminate/bus[v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.27, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 11
+    - spatie/laravel-model-states is locked to version 2.14.1 and an update of this package was not requested.
+    - spatie/laravel-model-states 2.14.1 requires illuminate/contracts ^12.0|^13.0 -> found illuminate/contracts[v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 12
+    - spatie/laravel-tags is locked to version 4.11.0 and an update of this package was not requested.
+    - spatie/laravel-tags 4.11.0 requires laravel/framework ^10.0|^11.0|^12.0|^13.0 -> found laravel/framework[v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.21, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.27, v10.48.28, v10.48.29, v10.49.0, v10.49.1, v10.50.0, v10.50.1, 10.50.2, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.3, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.48.0, v11.49.0, v11.50.0, v11.51.0, v11.52.0, v11.53.0, v11.53.1, v11.54.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 13
+    - spatie/laravel-webhook-client is locked to version 3.6.2 and an update of this package was not requested.
+    - spatie/laravel-webhook-client 3.6.2 requires illuminate/bus ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0 -> found illuminate/bus[v9.0.0, v9.0.1, v9.0.2, v9.1.0, v9.2.0, v9.3.0, v9.3.1, v9.4.0, v9.4.1, v9.5.0, v9.5.1, v9.6.0, v9.7.0, v9.8.0, v9.8.1, v9.9.0, v9.10.0, v9.10.1, v9.11.0, v9.12.0, v9.12.1, v9.12.2, v9.13.0, v9.14.0, v9.14.1, v9.15.0, v9.16.0, v9.17.0, v9.18.0, v9.19.0, v9.20.0, v9.21.0, v9.21.1, v9.21.2, v9.21.3, v9.21.4, v9.21.5, v9.21.6, v9.22.0, v9.22.1, v9.23.0, v9.24.0, v9.25.0, v9.25.1, v9.26.0, v9.26.1, v9.27.0, v9.28.0, v9.29.0, v9.30.0, v9.30.1, v9.31.0, v9.32.0, v9.33.0, v9.34.0, v9.35.0, v9.35.1, v9.36.0, v9.36.1, v9.36.2, v9.36.3, v9.36.4, v9.37.0, v9.38.0, v9.39.0, v9.40.0, v9.40.1, v9.41.0, v9.42.0, v9.42.1, v9.42.2, v9.43.0, v9.44.0, v9.45.0, v9.45.1, v9.46.0, v9.47.0, v9.48.0, v9.49.0, v9.50.0, v9.50.1, v9.50.2, v9.51.0, v9.52.0, v9.52.1, v9.52.2, v9.52.3, v9.52.4, v9.52.5, v9.52.6, v9.52.7, v9.52.8, v9.52.9, v9.52.10, v9.52.11, v9.52.12, v9.52.13, v9.52.14, v9.52.15, v9.52.16, v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.27, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 14
+    - vinkla/hashids is locked to version 13.0.0 and an update of this package was not requested.
+    - vinkla/hashids 13.0.0 requires illuminate/contracts ^12.0 -> found illuminate/contracts[v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 15
+    - laravel/pail is locked to version v1.2.7 and an update of this package was not requested.
+    - laravel/pail v1.2.7 requires illuminate/console ^10.24|^11.0|^12.0|^13.0 -> found illuminate/console[v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 16
+    - laravel/sail is locked to version v1.62.0 and an update of this package was not requested.
+    - laravel/sail v1.62.0 requires illuminate/console ^9.52.16|^10.0|^11.0|^12.0|^13.0 -> found illuminate/console[v9.52.16, v10.0.0, v10.0.1, v10.0.2, v10.0.3, v10.1.0, v10.1.1, v10.1.2, v10.1.3, v10.1.4, v10.1.5, v10.2.0, v10.3.0, v10.3.1, v10.3.2, v10.3.3, v10.4.0, v10.4.1, v10.5.0, v10.5.1, v10.6.0, v10.6.1, v10.6.2, v10.7.0, v10.7.1, v10.8.0, v10.9.0, v10.10.0, v10.10.1, v10.11.0, v10.12.0, v10.13.0, v10.13.1, v10.13.2, v10.13.3, v10.13.5, v10.14.0, v10.14.1, v10.15.0, v10.16.0, v10.16.1, v10.17.0, v10.17.1, v10.18.0, v10.19.0, v10.20.0, v10.21.0, v10.21.1, v10.22.0, v10.23.0, v10.23.1, v10.24.0, v10.25.0, v10.25.1, v10.25.2, v10.26.0, v10.26.1, v10.26.2, v10.27.0, v10.28.0, v10.29.0, v10.30.0, v10.30.1, v10.31.0, v10.32.0, v10.32.1, v10.33.0, v10.34.0, v10.34.1, v10.34.2, v10.35.0, v10.36.0, v10.37.1, v10.37.2, v10.37.3, v10.38.0, v10.38.1, v10.38.2, v10.39.0, v10.40.0, v10.41.0, v10.42.0, v10.43.0, v10.44.0, v10.45.0, v10.45.1, v10.46.0, v10.47.0, v10.48.0, v10.48.1, v10.48.2, v10.48.3, v10.48.4, v10.48.5, v10.48.6, v10.48.7, v10.48.8, v10.48.9, v10.48.10, v10.48.11, v10.48.12, v10.48.13, v10.48.14, v10.48.15, v10.48.16, v10.48.17, v10.48.18, v10.48.19, v10.48.20, v10.48.22, v10.48.23, v10.48.24, v10.48.25, v10.48.26, v10.48.28, v10.49.0, v11.0.0, v11.0.1, v11.0.2, v11.0.3, v11.0.4, v11.0.5, v11.0.6, v11.0.7, v11.0.8, v11.1.0, v11.1.1, v11.2.0, v11.3.0, v11.3.1, v11.4.0, v11.5.0, v11.6.0, v11.7.0, v11.8.0, v11.9.0, v11.9.1, v11.9.2, v11.10.0, v11.11.0, v11.11.1, v11.12.0, v11.13.0, v11.14.0, v11.15.0, v11.16.0, v11.17.0, v11.18.0, v11.18.1, v11.19.0, v11.20.0, v11.21.0, v11.22.0, v11.23.0, v11.23.1, v11.23.2, v11.23.4, v11.23.5, v11.24.0, v11.24.1, v11.25.0, v11.26.0, v11.27.0, v11.27.1, v11.27.2, v11.28.0, v11.28.1, v11.29.0, v11.30.0, v11.31.0, v11.32.0, v11.33.0, v11.33.1, v11.33.2, v11.34.0, v11.34.1, v11.34.2, v11.35.0, v11.35.1, v11.36.0, v11.36.1, v11.37.0, v11.38.0, v11.38.1, v11.38.2, v11.39.0, v11.39.1, v11.40.0, v11.41.0, v11.41.1, v11.41.2, v11.41.3, v11.42.0, v11.42.1, v11.43.0, v11.43.1, v11.43.2, v11.44.0, v11.44.1, v11.44.2, v11.44.3, v11.44.4, v11.44.5, v11.44.6, v11.44.7, v11.45.0, v11.45.1, v11.45.2, v11.45.3, v11.46.0, v11.46.1, v11.46.2, v11.47.0, v11.49.0, v11.50.0, v11.51.0, v12.0.0, v12.0.1, v12.1.0, v12.1.1, v12.2.0, v12.3.0, v12.4.0, v12.4.1, v12.5.0, v12.6.0, v12.7.0, v12.7.1, v12.7.2, v12.8.0, v12.8.1, v12.9.0, v12.9.1, v12.9.2, v12.10.0, v12.10.1, v12.10.2, v12.11.0, v12.11.1, v12.12.0, v12.13.0, v12.14.0, v12.14.1, v12.15.0, v12.16.0, v12.17.0, v12.18.0, v12.19.0, v12.19.1, v12.19.2, v12.19.3, v12.20.0, v12.21.0, v12.22.1, v12.23.0, v12.23.1, v12.24.0, v12.25.0, v12.26.0, v12.26.1, v12.26.2, v12.26.3, v12.26.4, v12.27.0, v12.27.1, v12.28.0, v12.28.1, v12.29.0, v12.30.0, v12.30.1, v12.31.0, v12.31.1, v12.32.0, v12.32.1, v12.32.2, v12.32.3, v12.32.4, v12.32.5, v12.33.0, v12.34.0, v12.35.0, v12.35.1, v12.36.0, v12.36.1, v12.37.0, v12.38.0, v12.38.1, v12.39.0, v12.40.0, v12.40.1, v12.40.2, v12.41.0, v12.41.1, v12.42.0, v12.43.0, v12.43.1, v12.44.0, v12.45.0, v12.45.1, v12.45.2, v12.46.0, v12.47.0, v12.48.0, v12.48.1, v12.49.0, v12.50.0, v12.51.0, v12.52.0, v12.53.0, v12.54.0, v12.54.1, v12.55.0, v12.55.1, v12.56.0, v12.57.0, v12.58.0, v12.59.0, v12.60.0, v12.60.1, v12.60.2, v12.61.0, v12.61.1, v12.62.0, v13.0.0, v13.1.0, v13.1.1, v13.2.0, v13.3.0, v13.4.0, v13.5.0, v13.6.0, v13.7.0, v13.8.0, v13.9.0, v13.10.0, v13.11.0, v13.11.1, v13.11.2, v13.12.0, v13.13.0, v13.14.0, v13.15.0, v13.16.0, v13.16.1, v13.17.0] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-m5cs-t1y6-qpcs") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+  Problem 17
+    - Root composer.json requires laravel/reverb * -> satisfiable by laravel/reverb[v1.7.0, v1.7.1, v1.8.0, v1.8.1, v1.9.0, v1.10.0, v1.10.1, v1.10.2].
+    - laravel/reverb[v1.7.0, v1.7.1, v1.8.0, v1.8.1, v1.9.0, v1.10.0, v1.10.1, v1.10.2] require guzzlehttp/psr7 ^2.6 -> found guzzlehttp/psr7[2.6.0, 2.6.1, 2.6.2, 2.6.3, 2.7.0, 2.7.1, 2.8.0, 2.8.1, 2.9.0, 2.9.1, 2.10.0, 2.10.1, 2.10.2, 2.10.3, 2.10.4, 2.11.0, 2.11.1, 2.12.0, 2.12.1, 2.12.2, 2.12.3] but these were not loaded, because they are affected by security advisories. To ignore the advisories, add ("PKSA-7qs6-zvnz-h66r") to the audit "ignore" config. To turn the feature off entirely, you can set "block-insecure" to false in your "audit" config.
+
+You can also try re-running composer require with an explicit version constraint, e.g. "composer require laravel/reverb:*" to figure out if any version is installable, or "composer require laravel/reverb:^2.1" if you know which you need.
+
+[37;41mInstallation failed, reverting ./composer.json and ./composer.lock to their original content.[39;49m
